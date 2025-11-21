@@ -190,7 +190,7 @@ namespace Buildalyzer
 
         internal static ProcessedCommandLine ProcessCscCommandLine(string commandLine)
         {
-            return ProcessCommandLine(commandLine, "csc.");
+            return ProcessCommandLine(commandLine, "csc");
         }
 
         internal struct ProcessedCommandLine
